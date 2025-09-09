@@ -1,0 +1,13 @@
+# dati e artefatti
+data/*
+!data/.gitkeep
+*.joblib
+*.pkl
+
+# notebook/py cache
+.ipynb_checkpoints/
+__pycache__/
+
+# env locali
+.env
+.venv/
